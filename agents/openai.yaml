@@ -1,4 +1,0 @@
-interface:
-  display_name: "Chengguang Image Style"
-  short_description: "Generate and edit Chinese poster-style visuals from Markdown jobs."
-  default_prompt: "Use $chengguang-image-style to generate a Chinese character poster from a job.md file."
