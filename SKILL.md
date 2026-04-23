@@ -5,7 +5,7 @@ description: Generate and edit Chengguang-style Chinese image posters, fan/chara
 
 # Chengguang Image Style
 
-Create or edit images matching the local `imageStyle` examples: Chinese fan/character design, cinematic banners, text-heavy posters, profile collages, dark editorial covers, game-event covers, and pastel scrapbook cards.
+Create or edit Chengguang-style images: Chinese fan/character design, cinematic banners, text-heavy posters, profile collages, dark editorial covers, game-event covers, and pastel scrapbook cards.
 
 ## Core workflow
 
